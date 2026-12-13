@@ -7,4 +7,4 @@ Milestones: \
 20.01.27 - Battle management, Menu, creating the levels \
 27.01.27 - Wishlist, visual, improvement \
 03.02.27 - Presentation/improvement \
-10.02.27 - Presentation \
+10.02.27 - Presentation 
