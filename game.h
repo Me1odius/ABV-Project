@@ -12,6 +12,7 @@ struct character
     int spd;              // Speed
     int dmg;              // Base attack damage
     char Spell[3][30];    // Three spells, max. 29 characters each
+    int defending;        // 1 for defending, 0 otherwise
 };
 
 // Structure for stage

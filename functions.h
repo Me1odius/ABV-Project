@@ -10,5 +10,6 @@
 
 #include "game.h"
 void attack(struct character *attacker, struct character *target);
+void defend(struct character *character);
 
 #endif /* functions_h */
