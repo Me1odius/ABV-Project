@@ -7,9 +7,14 @@
 
 #include <stdlib.h>
 #include <stdio.h>
+#include "game.h"
 
 int main(int argc, const char * argv[]) {
-    // insert code here...
+    struct character Bao;
+    struct character Negar;
+    struct character Volodymyr;
+
+
     printf("Hello, World!\n");
     return EXIT_SUCCESS;
 }

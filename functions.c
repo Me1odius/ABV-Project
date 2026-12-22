@@ -33,7 +33,6 @@ void attack(struct character *attacker, struct character *target)
 }
 
 // Defend Function
-
 void defend(struct character *character)
 {
     printf("%s geht in Verteidigungsstellung!\n", character->C_name);
