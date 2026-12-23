@@ -68,20 +68,24 @@ void role_choice(struct character *c)
         case DUELIST:
             c->hp   = 90;
             c->dmg  = 15;
-            c->spd  = 6;  
+            c->spd  = 6;
+            break;  
             
         case UNDEAD:
             c->hp   = 20;
             c->dmg  = 5;
             c->spd  = 1;
+            break;
         case ELEMENTAL:
             c->hp   = 30;
             c->dmg  = 10;
             c->spd  = 2;
+            break;
         case NIMBLE:
             c->hp   = 30;
             c->dmg  = 7;
             c->spd  = 3;
+            break;
 
     }
 }
