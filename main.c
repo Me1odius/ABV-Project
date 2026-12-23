@@ -10,9 +10,9 @@
 #include "game.h"
 
 int main(int argc, const char * argv[]) {
-    struct character Bao;
-    struct character Negar;
-    struct character Volodymyr;
+    struct character player_1 = characters[PALADIN];
+    struct character player_2 = characters[MAGE];
+    struct character player_3 = characters[DUELIST];
 
 
     printf("Hello, World!\n");

@@ -4,6 +4,14 @@
 
 
 // Structure for character
+
+enum character_ability{
+    MULTI_TARGET,
+    DELAYED_ATTACK,
+    ABILITY_COUNT // IMPORTANT: all the new abilitites have to be put before the Count, so that the sequence remains intact
+    //tbd
+}; // enum with characters' special abilities
+
 struct character
 {
     char C_name[8];       // Character name
@@ -13,7 +21,16 @@ struct character
     int dmg;              // Base attack damage
     char Spell[3][30];    // Three spells, max. 29 characters each
     int defending;        // 1 for defending, 0 otherwise
+    int abilities[ABIITY_COUNT]; // array of ones and zeroes switching all the abilities on or off for each character
 };
+
+enum character_id {
+    PALADIN,
+    MAGE,
+    DUELIST
+};
+
+extern const struct character characters[];
 
 // Structure for stage
 struct stage

@@ -65,3 +65,9 @@ int skill(void)
             return 0;
     }
 }
+
+const struct character characters[] = {
+    [PALADIN] = {"Paladin", 1, 1, 1, 1, {0, 0}}, // tbd
+    [MAGE] = {"Mage", 1, 1, 1, 1, {0, 0}}, // tbd
+    [DUELIST] = {"Duelist", 1, 150, 30, 20, {1, 1}}
+};
