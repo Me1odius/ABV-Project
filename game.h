@@ -15,7 +15,6 @@ enum character_ability{
 struct character
 {
     char C_name[8];       // Character name
-    char role[10];
     int lv;               // Level
     int hp;               // Health points
     int spd;              // Speed
@@ -26,10 +25,14 @@ struct character
     enum {                // Bao: I put this role enumn inside the this struct for better accessibility
     PALADIN,
     MAGE,
-    DUELIST
+    DUELIST,
+    UNDEAD,
+    ELEMENTAL,
+    NIMBLE
     }character_id;
     //int abilities[ABIITY_COUNT]; // array of ones and zeroes switching all the abilities on or off for each character     Bao: it has an error temporary outcomment
 };
+
 
 /*
 const char *role_name(struct character *c)
@@ -65,7 +68,21 @@ void role_choice(struct character *c)
         case DUELIST:
             c->hp   = 90;
             c->dmg  = 15;
-            c->spd  = 6;    
+            c->spd  = 6;  
+            
+        case UNDEAD:
+            c->hp   = 20;
+            c->dmg  = 5;
+            c->spd  = 1;
+        case ELEMENTAL:
+            c->hp   = 30;
+            c->dmg  = 10;
+            c->spd  = 2;
+        case NIMBLE:
+            c->hp   = 30;
+            c->dmg  = 7;
+            c->spd  = 3;
+
     }
 }
 

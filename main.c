@@ -37,5 +37,26 @@ int main(int argc, const char * argv[]) {
            "HP:     %d \n"
            "Speed:  %d \n \n", p3.C_name, p3.lv, p3.hp, p3.spd);
 
+    struct character e1 = {.C_name = "Ghoul" , .lv = 1, .character_id = UNDEAD};
+    role_choice(&e1);
+    printf("Name:   %s \n"
+           "Level:  %d \n"
+           "HP:     %d \n"
+           "Speed:  %d \n \n", e1.C_name, e1.lv, e1.hp, e1.spd);
+
+    struct character e2 = {.C_name = "Ratava" , .lv = 1, .character_id = ELEMENTAL};
+    role_choice(&e2);
+    printf("Name:   %s \n"
+           "Level:  %d \n"
+           "HP:     %d \n"
+           "Speed:  %d \n \n", e2.C_name, e2.lv, e2.hp, e2.spd);
+
+    struct character e3 = {.C_name = "Cerberus" , .lv = 1, .character_id = NIMBLE};
+    role_choice(&e3);
+    printf("Name:   %s \n"
+           "Level:  %d \n"
+           "HP:     %d \n"
+           "Speed:  %d \n \n", e3.C_name, e3.lv, e3.hp, e3.spd);
+
     return EXIT_SUCCESS;
 }
